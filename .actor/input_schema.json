@@ -1,0 +1,44 @@
+{
+	"title": "Square Catalog API Docs Gatherer Input",
+	"type": "object",
+	"schemaVersion": 1,
+	"properties": {
+		"startUrls": {
+			"title": "Start URLs",
+			"type": "array",
+			"description": "Official Square Catalog API docs and reference URLs to seed the search.",
+			"editor": "requestListSources",
+			"default": [
+				{
+					"url": "https://developer.squareup.com/docs/catalog-api"
+				},
+				{
+					"url": "https://developer.squareup.com/reference/square/catalog-api"
+				}
+			],
+			"prefill": [
+				{
+					"url": "https://developer.squareup.com/docs/catalog-api"
+				},
+				{
+					"url": "https://developer.squareup.com/reference/square/catalog-api"
+				}
+			]
+		},
+		"maxResults": {
+			"title": "Max Results",
+			"type": "integer",
+			"description": "Maximum number of allowlisted Square Catalog API pages to export.",
+			"default": 20,
+			"minimum": 1,
+			"maximum": 50
+		},
+		"includeRawMarkdown": {
+			"title": "Include Raw Markdown",
+			"type": "boolean",
+			"description": "Include each page's markdown in dataset items. Disable for smaller JSON output.",
+			"default": true
+		}
+	},
+	"required": []
+}

@@ -1,0 +1,16 @@
+{
+	"actorOutputSchemaVersion": 1,
+	"title": "Square Catalog API docs output",
+	"properties": {
+		"dataset": {
+			"type": "string",
+			"title": "Catalog API pages",
+			"template": "{{links.apiDefaultDatasetUrl}}/items"
+		},
+		"markdownBundle": {
+			"type": "string",
+			"title": "Markdown bundle",
+			"template": "{{links.apiDefaultKeyValueStoreUrl}}/records/CATALOG_API_DOCS.md"
+		}
+	}
+}

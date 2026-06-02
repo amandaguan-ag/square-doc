@@ -1,0 +1,18 @@
+{
+	"actorKeyValueStoreSchemaVersion": 1,
+	"title": "Square Catalog API docs key-value output",
+	"collections": {
+		"markdownBundle": {
+			"title": "Markdown bundle",
+			"description": "Combined markdown export of the allowlisted Square Catalog API pages.",
+			"key": "CATALOG_API_DOCS.md",
+			"contentTypes": ["text/markdown"]
+		},
+		"manifest": {
+			"title": "Manifest",
+			"description": "Run metadata and URL allowlist summary.",
+			"key": "MANIFEST.json",
+			"contentTypes": ["application/json"]
+		}
+	}
+}

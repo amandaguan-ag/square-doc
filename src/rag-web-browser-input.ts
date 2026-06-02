@@ -1,0 +1,37 @@
+export function createRagWebBrowserInput(query: string, maxResults: number) {
+    return {
+        debugMode: false,
+        maxResults,
+        outputFormats: ['markdown'],
+        query,
+        removeCookieWarnings: true,
+        requestTimeoutSecs: 40,
+        serpProxyGroup: 'GOOGLE_SERP',
+        serpMaxRetries: 2,
+        proxyConfiguration: {
+            useApifyProxy: true,
+        },
+        scrapingTool: 'raw-http',
+        removeElementsCssSelector: [
+            'nav',
+            'footer',
+            'script',
+            'style',
+            'noscript',
+            'svg',
+            "img[src^='data:']",
+            '[role="alert"]',
+            '[role="banner"]',
+            '[role="dialog"]',
+            '[role="alertdialog"]',
+            '[aria-modal="true"]',
+            '[class*="sidebar" i]',
+            '[class*="feedback" i]',
+            '[class*="cookie" i]',
+        ].join(', '),
+        htmlTransformer: 'none',
+        desiredConcurrency: 3,
+        maxRequestRetries: 1,
+        dynamicContentWaitSecs: 10,
+    };
+}
